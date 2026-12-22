@@ -1,2 +1,15 @@
 # Fenris Fenrir
 * half-giant, magician, fighter
+
+* 1.71 meters tall, long black hair, BHW measurements 95-65-90.
+
+  
+1. Full-Body Front View Prompt: Fenris (with Metallic Sport Shoes)
+
+Prompt: Full-body photorealistic studio portrait of a 1.71-meter-tall East Asian woman embodying Fenris, with fair skin, a slender athletic warrior silhouette, an oval-to-heart face shape, large elongated almond-feline dark eyes with a sharp, composed gaze, a straight moderately high nasal bridge with a softly rounded, gently projected tip, and full, pouty pink lips featuring a pronounced central upper lip and subtly upturned corners. Her long, silky jet-black hair is parted down the center with long face-framing front strands, two thin braided side plaits hanging down past her chest, a high back ponytail tied with flowing crimson-pink silk ribbons, and the rest of her long black hair cascading down her back. She wears a realistic, cinematic live-action adaptation of the navy-blue and white warrior armor outfit from the comic reference: massive, sculpted oversized ivory-white curved shoulder pauldrons accented with dark metallic circular eye-emblems and jagged black trim; a fitted deep navy-indigo sleeveless wrap tunic with light-blue trim, gold-and-crimson Chinese knot ornaments with a hanging yellow silk tassel at the midriff, and flowing royal-blue silk waist sashes draping down her sides; an articulated futuristic ivory-white and gold-trimmed armored gauntlet on her right arm and dark fingerless combat gloves; and high-waisted fitted navy-indigo warrior trousers with a crisscross lace-up cutout front panel and a sculpted silver-metallic wolf-skull belt buckle at the waist. On her feet, she wears flat, heavy futuristic white-and-metallic armored sport shoes with rugged dark rubber soles, brushed silver-metallic toe caps, and articulated ankle guards matching Chaos's combat footwear—no high heels. She stands tall and poised in a confident, grounded warrior stance on a clean light-gray seamless studio background, soft dramatic studio lighting, realistic brushed metal, ceramic armor, and heavy silk-cotton fabric textures, 85mm lens, sharp focus, 8k, photorealistic.
+
+2. Close-Up Portrait Prompt: Fenris
+
+Prompt: Close-up front studio portrait (head and shoulders / upper chest framing) of the 1.71-meter-tall East Asian woman Fenris, preserving her exact oval-to-heart face shape, large elongated almond-feline eyes, straight moderately high nasal bridge with a softly rounded gently projected tip, and full pouty lips with a pronounced central upper lip and upturned corners. Her long silky jet-black hair has center-parted face-framing strands, two thin braided side plaits, and flowing crimson-pink hair ribbons behind her head. She wears the deep navy-indigo wrap tunic with light-blue collar trim and the massive sculpted ivory-white shoulder pauldrons with dark circular eye-emblems. Soft dramatic studio lighting, clean light-gray seamless background, 85mm lens, shallow depth of field, 8k, photorealistic.
+
+
