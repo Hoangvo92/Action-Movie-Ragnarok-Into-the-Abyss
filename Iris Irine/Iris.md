@@ -1,0 +1,10 @@
+# Iris Irine
+
+* a sub character
+* 17 years old, daughter of rich family from Yevon
+* always wear high heels
+
+
+1. Full-Body Front View Prompt: Iris Irine 
+
+ * Prompt: Full-length head-to-toe photorealistic studio portrait of a 1.73-meter-tall Russian-Mongolian woman embodying Iris Irine, blending Slavic and Mongolian features with fair luminous skin, a slender graceful silhouette, and 85-58-86 cm (Bust-Waist-Hips) measurements. She has a sculpted oval-heart face shape with balanced proportions, prominent high cheekbones, and a softly tapered V-line jaw; elongated, upturned almond-shaped eyes with a distinct fox-eye contour; medium-full softly arched eyebrows with a slightly elongated tapered tail following her natural brow bone; a slender, high-bridged straight nose with a slightly rounded, softly upturned tip; and naturally full, plump, well-balanced lips with a softly sculpted rounded Cupid's bow. Her long, silky jet-black hair is styled in a half-updo with two high symmetric ponytails (half-up twin ponytails) secured on either side of her crown, accented with structured upright two-pointed ribbon hair ornaments at the base of each ponytail, wispy face-framing bangs, and the lower half of her long straight black hair cascading smoothly past her shoulders down her back. She wears a realistic, cinematic live-action adaptation of the outfit from the comic reference: a fitted sleeveless black mini-dress with thin shoulder straps, a sweetheart neckline, crisp white vertical piping down the side seams, and side-slit hem; a black choker necklace with a metallic U-shaped pendant; spherical drop earrings; long black fingerless arm-warmer sleeves with white top cuffs and folded white wrist cuffs; and glossy crimson-red pointed-toe stiletto high heels with a slim ankle strap, clearly visible resting on the studio floor. She stands tall and poised in a confident, graceful stance on a clean light-gray seamless studio background, soft dramatic studio lighting, realistic matte stretch-fabric, glossy patent leather, and brushed metal textures, 85mm lens, sharp focus, 8k, photorealistic.
