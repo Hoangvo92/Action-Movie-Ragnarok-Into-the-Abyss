@@ -8,3 +8,7 @@
  * Angle C: Keep the exact same camera angle, perspective, wide cobblestone road, and medieval European-fantasy stone-and-timber buildings of Prontera Street from the reference image , but update the scene with localized battle damage from a powerful sword impact. The roadside stone wall in view shows a deep jagged impact crater and fractured masonry cracks, with shattered rock chunks, broken stone debris, and scattered rubble lying across the adjacent cobblestones. Adjacent wooden crates and market awnings are damaged, with faint drifting stone dust suspended in the daylight air while the surrounding Prontera street and background architecture stay unchanged. Photorealistic cinematic fantasy movie still, crisp architectural detail, 4K.
 
 --Save in PronteraRoadClip2
+
+
+
+** Dec 25/2026: problem occured. Characters look like cartoon. temporary solution: for each clip, upload the two prompts to Google AI, say demand "Make these prompts photorealistic despite glowing sword and fantasy theme. Characters should be photorealistic. clothes are already added to character elements. Keep the positions and camera angles in the prompts". The rest is testing. Due to limited credits, the project will take months.
